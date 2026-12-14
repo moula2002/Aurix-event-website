@@ -22,8 +22,8 @@ const contactInfo = [
   {
     icon: Mail,
     label: 'Email Us',
-    value: 'contact@axaurix.com',
-    isLink: 'mailto:contact@axaurix.com',
+    value: 'contact@axaurixevents.com',
+    isLink: 'mailto:contact@axaurixevents.com',
   },
 ];
 

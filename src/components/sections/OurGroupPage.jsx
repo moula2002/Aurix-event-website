@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { CalendarCheck, UtensilsCrossed, Globe2, Plus, ArrowUpRight, Star, ExternalLink, GlassWater } from 'lucide-react';
+import { CalendarCheck, UtensilsCrossed, Globe2, Plus, ArrowUpRight, Star, ExternalLink, GlassWater, TrendingUp } from 'lucide-react';
 import SectionHeader from '../layout/SectionHeader';
 import { Link } from 'react-router-dom';
 
@@ -72,6 +72,22 @@ const divisions = [
     badgeBg: 'bg-amber-500',
     link: '/contact',
     image: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800',
+    isCurrentSite: false,
+  },
+  {
+    icon: TrendingUp,
+    name: 'Strategic Investments',
+    tagline: 'Ax Aurix Investments',
+    desc: 'Strategic capital allocation, portfolio management, and high-growth venture partnerships across the UAE and international markets. We identify, fund, and scale promising opportunities across hospitality, events, technology, and real estate.',
+    features: ['Venture Capital', 'Real Estate', 'Hospitality Assets', 'Portfolio Management', 'Strategic Partnerships', 'Market Expansion'],
+    gradient: 'from-emerald-400 via-teal-500 to-emerald-600',
+    lightBg: 'bg-emerald-50',
+    textAccent: 'text-emerald-600',
+    borderAccent: 'border-emerald-200',
+    badge: 'Coming Soon',
+    badgeBg: 'bg-emerald-600',
+    link: '/contact',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=800',
     isCurrentSite: false,
   },
   {

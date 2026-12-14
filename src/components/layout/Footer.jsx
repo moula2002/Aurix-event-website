@@ -201,9 +201,9 @@ const Footer = () => {
             }`}
           >
             <a
-              href="mailto:info@axaurixevents.ae"
+              href="mailto:info@axaurixevents.com"
               className="w-10 h-10 rounded-full border border-[#f59e0b] flex items-center justify-center text-[#f59e0b] bg-black/40 hover:bg-[#f59e0b] hover:text-black hover:shadow-[0_0_15px_rgba(245,158,11,0.4)] hover:scale-105 transition-all duration-200 shadow-[0_0_10px_rgba(245,158,11,0.2)] shrink-0 group"
-              aria-label="Email info@axaurixevents.ae"
+              aria-label="Email info@axaurixevents.com"
             >
               <Mail size={16} strokeWidth={2.2} />
             </a>
@@ -212,10 +212,10 @@ const Footer = () => {
                 EMAIL US
               </span>
               <a
-                href="mailto:info@axaurixevents.ae"
+                href="mailto:info@axaurixevents.com"
                 className="text-white hover:text-[#f59e0b] font-bold text-xs sm:text-sm tracking-wide transition-colors lowercase"
               >
-                info@axaurixevents.ae
+                info@axaurixevents.com
               </a>
             </div>
           </div>
@@ -291,7 +291,7 @@ const Footer = () => {
             >
               Ax Aurix Group
             </a>
-            {' '}— Events · Dining · Digital
+            {' '}— Events · Dining · Digital · Investments
           </p>
         </div>
 

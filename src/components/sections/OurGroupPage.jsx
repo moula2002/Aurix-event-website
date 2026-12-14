@@ -187,9 +187,12 @@ const AnimatedServiceDetailRow = ({ div, idx }) => {
               Visit site <ArrowUpRight size={16} />
             </Link>
           ) : (
-            <span className={`inline-flex items-center gap-2 text-sm font-black ${div.textAccent} opacity-80`}>
-              Coming Soon — Stay tuned!
-            </span>
+            <Link
+              to="/contact"
+              className={`inline-flex items-center gap-2 text-sm font-black px-6 py-3 rounded-full bg-gradient-to-r ${div.gradient} text-white w-fit shadow-md hover:shadow-lg transition-shadow`}
+            >
+              Contact Us <ArrowUpRight size={16} />
+            </Link>
           )}
         </div>
       </div>

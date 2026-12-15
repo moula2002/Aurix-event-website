@@ -155,7 +155,9 @@ const AnimatedServiceDetailRow = ({ div, idx }) => {
         {/* Content Panel */}
         <div className="w-full md:w-1/2 p-8 md:p-14 lg:p-16 flex flex-col justify-center gap-6 bg-white">
           <div className="flex items-center gap-3">
-            <span className={`text-xs font-black text-white px-3 py-1 rounded-full ${div.badgeBg}`}>{div.badge}</span>
+            {div.name !== 'Strategic Investments' && (
+              <span className={`text-xs font-black text-white px-3 py-1 rounded-full ${div.badgeBg}`}>{div.badge}</span>
+            )}
             <p className={`text-xs font-black tracking-[0.2em] uppercase ${div.textAccent}`}>{div.tagline}</p>
           </div>
 
@@ -343,14 +345,16 @@ const OurGroupPage = () => {
                     <div className={`h-1 w-full bg-gradient-to-r ${div.gradient}`} />
 
                     <div className="p-6 flex flex-col gap-4 flex-1 bg-white">
-                      <div className={`flex items-center justify-between ${
-                        cardsInView ? `ourgroup-badge-${cardNum}-entrance` : 'ourgroup-badge-initial'
-                      }`}>
-                        <span className={`inline-flex items-center gap-1.5 text-xs font-black tracking-wide text-white px-3 py-1 rounded-full ${div.badgeBg}`}>
-                          {div.isCurrentSite && <Star size={10} fill="white" />}
-                          {div.badge}
-                        </span>
-                      </div>
+                      {div.name !== 'Strategic Investments' && (
+                        <div className={`flex items-center justify-between ${
+                          cardsInView ? `ourgroup-badge-${cardNum}-entrance` : 'ourgroup-badge-initial'
+                        }`}>
+                          <span className={`inline-flex items-center gap-1.5 text-xs font-black tracking-wide text-white px-3 py-1 rounded-full ${div.badgeBg}`}>
+                            {div.isCurrentSite && <Star size={10} fill="white" />}
+                            {div.badge}
+                          </span>
+                        </div>
+                      )}
 
                       <div className={`flex flex-col gap-1 flex-1 ${
                         cardsInView ? `ourgroup-content-${cardNum}-entrance` : 'ourgroup-content-initial'

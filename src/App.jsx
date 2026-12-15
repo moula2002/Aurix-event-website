@@ -29,7 +29,6 @@ const Contact = lazy(() => import('./components/sections/Contact'));
 const EventsPage = lazy(() => import('./components/sections/EventsPage'));
 
 const WhyChooseUs = lazy(() => import('./components/sections/WhyChooseUs'));
-const Clients = lazy(() => import('./components/sections/Clients'));
 
 const OurGroup = lazy(() => import('./components/sections/OurGroup'));
 const OurGroupPage = lazy(() => import('./components/sections/OurGroupPage'));
@@ -85,7 +84,6 @@ const AnimatedRoutes = ({ onRouteReady }) => {
               <Approach />
               <Portfolio />
               <SubServicesCarousel />
-              <Clients />
               <Contact />
             </PageWrapper>
           } />
